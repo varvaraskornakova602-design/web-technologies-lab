@@ -1,2 +1,3 @@
-# web-technologies-lab
-Laboratory works on web technologies
+## Лабораторна робота №1
+Тема: Основи роботи з GitHub.
+## Скорнякова Варвара
